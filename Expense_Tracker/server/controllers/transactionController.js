@@ -30,6 +30,7 @@ exports.getTransactions = async (req, res) => {
     res.json(transactions);
   } catch (error) {
     res.status(500).json({ message: "Failed to fetch transactions" });
+    console.log({ error });
   }
 };
 
@@ -55,7 +56,8 @@ exports.updateTransaction = async (req, res) => {
 
     res.json(updated);
   } catch (error) {
-    res.status(500).json({ message: "Failed to update transaction" });
+      res.status(500).json({ message: "Failed to update transaction" });
+      console.log({ error });
   }
 };
 

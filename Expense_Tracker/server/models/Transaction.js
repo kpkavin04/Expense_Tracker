@@ -10,7 +10,7 @@ const transactionSchema = new mongoose.Schema(
       required: false
     },
 
-    // Amount of money (positive number)
+    // Amount of money
     amount: {
       type: Number,
       required: true
@@ -23,7 +23,7 @@ const transactionSchema = new mongoose.Schema(
       required: true
     },
 
-    // Category of the transaction (e.g. Food, Rent, Salary)
+    // Category of the transaction
     category: {
       type: String,
       required: true,

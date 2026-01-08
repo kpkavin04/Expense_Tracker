@@ -7,12 +7,12 @@ exports.getSummary = async (req, res) => {
     const userId = new mongoose.Types.ObjectId(req.user);
 
     const result = await Transaction.aggregate([
-      // 1️⃣ Only this user's transactions
+      // Only this user's transactions
       {
         $match: { userId }
       },
 
-      // 2️⃣ Group by type (income / expense)
+      // Group by type (income / expense)
       {
         $group: {
           _id: "$type",
@@ -37,6 +37,7 @@ exports.getSummary = async (req, res) => {
     });
   } catch (error) {
     res.status(500).json({ message: "Failed to fetch summary" });
+    console.log({error})
   }
 };
 

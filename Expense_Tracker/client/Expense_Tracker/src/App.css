@@ -90,7 +90,7 @@ body {
   max-width: 1400px;
 }
 
-/* Auth Pages (Login/Register) */
+/* Auth Pages */
 .auth-container {
   min-height: 100vh;
   display: flex;

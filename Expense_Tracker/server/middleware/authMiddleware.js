@@ -16,6 +16,7 @@ const authMiddleware = (req, res, next) => {
     next();
   } catch (error) {
     res.status(401).json({ message: "Invalid token" });
+    console.log({error})
   }
 };
 

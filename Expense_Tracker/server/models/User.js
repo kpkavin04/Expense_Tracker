@@ -10,7 +10,7 @@ const userSchema = new mongoose.Schema(
       trim: true
     },
 
-    // User's email (used for login)
+    // User's email
     email: {
       type: String,
       required: true,
@@ -19,7 +19,7 @@ const userSchema = new mongoose.Schema(
       trim: true
     },
 
-    // Hashed password (never store plaintext)
+    // Hashed password
     password: {
       type: String,
       required: true,
@@ -33,7 +33,7 @@ const userSchema = new mongoose.Schema(
 
 // password hashing
 // this is a pre-save hook, runs automatically everytime "save" is ran
-// 🔐 Pre-save hook: hash password before saving
+// Pre-save hook: hash password before saving
 userSchema.pre("save", async function (next) {
   // Only hash if password is new or modified
   if (!this.isModified("password")) {
