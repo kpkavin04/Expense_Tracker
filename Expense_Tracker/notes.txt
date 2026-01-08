@@ -1,0 +1,20 @@
+username: kpkavin04_db_user
+password: xWLMeR3LiH0AZjzE
+{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OTUwYWQzMmIzOTBjYzYwZGM3MjBkZTciLCJpYXQiOjE3NjY4OTU0MDYsImV4cCI6MTc2NzUwMDIwNn0.M4xrgPY3X9eDmdcEEszQ5QT-x8q56KQ4grYuyxrmzgs"}
+
+
+// login lifecycle
+Login.tsx
+  ↓ calls
+useAuth()
+  ↓ returns
+AuthContext value
+  ↓ contains
+login function
+  ↓ implemented in
+AuthProvider.tsx
+  ↓ calls
+authApi.login()
+  ↓ sends request to backend
+  ↓ backend returns token
+  ↓ stored in state + localStorage
