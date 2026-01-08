@@ -1,9 +1,9 @@
 export interface Transaction {
   _id: string;
   userId: string;
-  title: string;
+  description: string;
   amount: number;
   type: "income" | "expense";
-  category?: string;
+  category: string;
   date: string;
 }
