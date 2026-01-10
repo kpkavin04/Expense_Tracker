@@ -1,7 +1,7 @@
 const API_URL = "http://localhost:5001/auth";
 
 
-// the authApi specifies the login and register method which 
+// the authApi specifies the login and register method
 export const authApi = {
   async login(email: string, password: string) {
     const res = await fetch(`${API_URL}/login`, {
@@ -15,7 +15,7 @@ export const authApi = {
       throw new Error(err.message || "Login failed");
     }
 
-    return res.json(); // { token, user }
+    return res.json(); 
   },
 
   async register(name: string, email: string, password: string) {

@@ -9,7 +9,11 @@ import { AuthProvider } from "./context/AuthProvider";
 // avoids prop drilling
 // ensures hook safety
 // ensures good scaling as future pages will automatically get auth access
-ReactDOM.createRoot(document.getElementById("root")!).render(
+const domNode = document.getElementById("root");
+
+const root = ReactDOM.createRoot(domNode!)
+  
+root.render(
   <React.StrictMode>
     <AuthProvider>
       <App />

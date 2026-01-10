@@ -3,14 +3,11 @@ const bcrypt = require("bcrypt");
 
 const userSchema = new mongoose.Schema(
   {
-    // User's display name
     name: {
       type: String,
       required: true,
       trim: true
     },
-
-    // User's email
     email: {
       type: String,
       required: true,
@@ -18,14 +15,13 @@ const userSchema = new mongoose.Schema(
       lowercase: true,
       trim: true
     },
-
-    // Hashed password
     password: {
       type: String,
       required: true,
       minlength: 6
     }
   },
+  // Automatically adds createdAt and updatedAt fields
   {
     timestamps: true
   }
